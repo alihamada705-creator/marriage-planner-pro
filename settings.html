@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>الإعدادات — مخطط الزواج</title>
+<meta name="theme-color" content="#A6793F">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@300;400;500;700;900&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/dark.css">
+<link rel="stylesheet" href="css/mobile.css">
+<link rel="stylesheet" href="css/tablet.css">
+<link rel="stylesheet" href="css/desktop.css">
+<style>
+  .setting-row{ display:flex; align-items:center; justify-content:space-between; padding:16px 4px; border-bottom:1px solid var(--surface-border); gap:16px; flex-wrap:wrap; }
+  .setting-row:last-child{ border-bottom:none; }
+  .setting-row .meta{ font-size:var(--fs-xs); color:var(--text-dim); margin-top:2px; }
+  .switch{ position:relative; width:50px; height:28px; }
+  .switch input{ opacity:0; width:0; height:0; }
+  .slider{ position:absolute; inset:0; background:var(--surface-solid); border:1px solid var(--surface-border); border-radius:var(--r-full); cursor:pointer; transition:.2s; }
+  .slider::before{ content:""; position:absolute; width:20px; height:20px; right:3px; top:50%; transform:translateY(-50%); background:var(--primary); border-radius:50%; transition:.2s; }
+  input:checked + .slider::before{ right:auto; left:3px; }
+  .font-options{ display:flex; gap:10px; flex-wrap:wrap; }
+  .font-option{ padding:8px 16px; border-radius:var(--r-full); border:1px solid var(--surface-border); background:var(--surface-solid); cursor:pointer; font-size:var(--fs-sm); }
+  .font-option.active{ background:var(--primary); color:#fff; border-color:var(--primary); }
+</style>
+</head>
+<body>
+  <div id="mobile-bar-slot"></div>
+  <div class="app-shell">
+    <div id="app-nav-slot"></div>
+    <main class="app-main">
+      <div class="content">
+        <div class="page-head animate-in">
+          <div><span class="eyebrow">التخصيص</span><h1>الإعدادات</h1></div>
+        </div>
+
+        <div class="card animate-in" style="margin-bottom:20px;">
+          <div class="card-title">خطة الـ ١٨٠ يوم</div>
+          <div class="setting-row">
+            <div>
+              <div>تاريخ بدء الخطة</div>
+              <div class="meta">تُستخدم لحساب "اليوم الحالي" تلقائيًا في كل الصفحات</div>
+            </div>
+            <input type="date" id="startDateInput" class="field" style="padding:8px 12px;border-radius:8px;border:1px solid var(--surface-border);background:var(--surface-solid);color:var(--text);">
+          </div>
+        </div>
+
+        <div class="card animate-in" style="margin-bottom:20px;">
+          <div class="card-title">المظهر</div>
+          <div class="setting-row">
+            <div>
+              <div>الوضع الليلي</div>
+              <div class="meta">التبديل بين الوضع الفاتح والداكن</div>
+            </div>
+            <label class="switch"><input type="checkbox" id="themeSwitch"><span class="slider"></span></label>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div>الخط</div>
+              <div class="meta">يُطبَّق على كل نصوص التطبيق</div>
+            </div>
+            <div class="font-options">
+              <button class="font-option" data-font="tajawal" type="button">Tajawal</button>
+              <button class="font-option" data-font="cairo" type="button">Cairo</button>
+              <button class="font-option" data-font="ibm" type="button">IBM Plex Sans Arabic</button>
+            </div>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div>حجم الخط</div>
+              <div class="meta">تكبير أو تصغير كل نصوص الواجهة</div>
+            </div>
+            <input type="range" id="fontSizeRange" min="85" max="130" step="5" style="width:160px;">
+          </div>
+        </div>
+
+        <div class="card animate-in">
+          <div class="card-title">النسخ الاحتياطي</div>
+          <p class="sub" style="margin-bottom:12px;">لحفظ بياناتك أو نقلها لجهاز آخر، استخدم صفحة <a href="backup.html" style="color:var(--primary-strong); font-weight:700;">النسخ الاحتياطي</a>.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/settings.js"></script>
+</body>
+</html>

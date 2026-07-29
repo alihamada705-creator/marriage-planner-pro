@@ -1,0 +1,106 @@
+/* ==========================================================================
+   variables.css — Design tokens
+   Palette: "محبرة وقمر" (Ink & Moon) — warm brass + deep sage, glass surfaces
+   Light  = parchment-sage paper · Dark = deep ink-green night
+   ========================================================================== */
+
+:root{
+  /* ---- Brand ---- */
+  --brass-50:  #F7F1E6;
+  --brass-200: #E7D3AC;
+  --brass-400: #C9A06A;
+  --brass-500: #A6793F;
+  --brass-700: #7C592C;
+
+  --sage-100:  #E4ECE4;
+  --sage-300:  #9FBBA4;
+  --sage-500:  #5C7A62;
+  --sage-700:  #3E5843;
+
+  --rose-500:  #A65046;
+
+  /* ---- Type scale ---- */
+  --font-display: 'Cairo', sans-serif;
+  --font-body: 'Tajawal', sans-serif;
+  --font-mono-ar: 'IBM Plex Sans Arabic', sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: 1.75rem;
+  --fs-2xl: 2.25rem;
+  --fs-3xl: 3rem;
+
+  /* ---- Spacing (4px scale) ---- */
+  --sp-1: 4px;  --sp-2: 8px;  --sp-3: 12px; --sp-4: 16px;
+  --sp-5: 20px; --sp-6: 24px; --sp-8: 32px; --sp-10: 40px;
+  --sp-12: 48px; --sp-16: 64px;
+
+  /* ---- Radius ---- */
+  --r-sm: 8px; --r-md: 14px; --r-lg: 22px; --r-full: 999px;
+
+  /* ---- Elevation ---- */
+  --shadow-1: 0 1px 3px rgba(20,20,10,.08);
+  --shadow-2: 0 6px 20px rgba(20,20,10,.12);
+  --shadow-3: 0 16px 40px rgba(20,20,10,.18);
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(.4,0,.2,1);
+  --dur-fast: 140ms;
+  --dur-base: 240ms;
+  --dur-slow: 420ms;
+
+  /* ---- Layout ---- */
+  --nav-w: 240px;
+  --nav-w-collapsed: 76px;
+  --content-max: 1180px;
+}
+
+/* ============ LIGHT THEME (default) ============ */
+:root,
+[data-theme="light"]{
+  --bg: #EFEFE4;
+  --bg-alt: #E6E5D6;
+  --surface: rgba(255,255,255,.62);
+  --surface-solid: #FBFAF4;
+  --surface-border: rgba(60,60,40,.10);
+  --text: #202821;
+  --text-dim: #5B6459;
+  --text-faint: #8B9186;
+
+  --primary: var(--brass-500);
+  --primary-strong: var(--brass-700);
+  --primary-soft: var(--brass-200);
+  --accent: var(--sage-500);
+  --accent-strong: var(--sage-700);
+  --accent-soft: var(--sage-100);
+  --danger: var(--rose-500);
+
+  --glass-blur: blur(18px);
+  --scrim: rgba(20,24,18,.35);
+}
+
+/* ============ DARK THEME ============ */
+[data-theme="dark"]{
+  --bg: #121A16;
+  --bg-alt: #17211C;
+  --surface: rgba(255,255,255,.05);
+  --surface-solid: #1B241F;
+  --surface-border: rgba(255,255,255,.09);
+  --text: #EDE8DA;
+  --text-dim: #B7BDB2;
+  --text-faint: #7C877E;
+
+  --primary: var(--brass-400);
+  --primary-strong: var(--brass-200);
+  --primary-soft: rgba(201,160,106,.18);
+  --accent: var(--sage-300);
+  --accent-strong: #C3D8C6;
+  --accent-soft: rgba(159,187,164,.14);
+  --danger: #D08078;
+
+  --glass-blur: blur(20px);
+  --scrim: rgba(0,0,0,.55);
+}

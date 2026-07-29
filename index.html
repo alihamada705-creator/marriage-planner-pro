@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>مخطط الزواج — Marriage Planner Pro</title>
+<meta name="theme-color" content="#A6793F">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@300;400;500;700;900&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  body{ display:flex; align-items:center; justify-content:center; min-height:100vh; }
+  .splash{ text-align:center; }
+  .splash .mark{
+    width:88px; height:88px; margin:0 auto var(--sp-5); border-radius:var(--r-lg);
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--font-display); font-weight:800; color:#fff; font-size:var(--fs-xl);
+    box-shadow:var(--shadow-2);
+    animation:pop .6s var(--ease) both;
+  }
+  @keyframes pop{ from{ opacity:0; transform:scale(.8);} to{ opacity:1; transform:scale(1);} }
+  .splash h1{ font-size:var(--fs-xl); margin-bottom:var(--sp-1); }
+  .splash p{ color:var(--text-dim); font-size:var(--fs-sm); }
+  .splash .spinner{ margin:var(--sp-6) auto 0; }
+</style>
+</head>
+<body>
+  <div class="splash">
+    <div class="mark">١٨٠</div>
+    <h1>مخطط الزواج</h1>
+    <p>Marriage Planner Pro — جارٍ التحميل…</p>
+    <div class="spinner" style="width:24px;height:24px;border:3px solid var(--surface-border);border-top-color:var(--primary);border-radius:50%;animation:spin .7s linear infinite;"></div>
+  </div>
+
+  <script type="module">
+    import { applyInitialTheme } from './js/theme.js';
+    applyInitialTheme();
+    setTimeout(() => { window.location.replace('dashboard.html'); }, 500);
+  </script>
+</body>
+</html>

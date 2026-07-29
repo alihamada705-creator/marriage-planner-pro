@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>اللوحة الرئيسية — مخطط الزواج</title>
+<meta name="theme-color" content="#A6793F">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@300;400;500;700;900&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/dark.css">
+<link rel="stylesheet" href="css/mobile.css">
+<link rel="stylesheet" href="css/tablet.css">
+<link rel="stylesheet" href="css/desktop.css">
+</head>
+<body>
+  <div id="mobile-bar-slot"></div>
+
+  <div class="app-shell">
+    <div id="app-nav-slot"></div>
+
+    <main class="app-main">
+      <div class="content">
+        <div class="page-head animate-in">
+          <div>
+            <span class="eyebrow" id="phaseBadge">المرحلة ١</span>
+            <h1>أهلًا بك في رحلتك</h1>
+            <div class="sub" id="dateLine">—</div>
+          </div>
+          <span class="badge badge-accent" id="daysRemaining">—</span>
+        </div>
+
+        <div class="grid" style="grid-template-columns:220px 1fr; gap:24px; margin-bottom:32px;" id="heroGrid">
+          <div class="card animate-in" style="display:flex;align-items:center;justify-content:center;">
+            <div class="ring-wrap" id="dayRing"></div>
+          </div>
+          <div class="card animate-in" style="display:flex;flex-direction:column;justify-content:center;gap:14px;">
+            <div>
+              <div class="progress-track"><div class="progress-fill" id="overallProgressFill" style="width:0%"></div></div>
+              <div class="sub" id="overallProgressLabel" style="margin-top:8px;">٠٪ من الرحلة مكتملة</div>
+            </div>
+            <p id="dailyReminder" style="color:var(--text-dim); font-style:italic; font-size:var(--fs-sm);">—</p>
+            <a href="day.html" class="btn btn-primary" style="align-self:flex-start;">
+              <i class="fa-solid fa-arrow-left"></i> اذهب لخطة اليوم كاملة
+            </a>
+          </div>
+        </div>
+
+        <h2 style="font-size:var(--fs-lg); margin-bottom:16px;">إحصائيات سريعة</h2>
+        <div class="grid grid-4" id="statGrid" style="margin-bottom:32px;"></div>
+
+        <div class="card animate-in">
+          <div class="card-title">أول مهام اليوم</div>
+          <div id="todayTasks"></div>
+          <a href="day.html" id="seeAllTasksLink" class="btn btn-ghost" style="margin-top:16px;">عرض كل مهام اليوم</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>

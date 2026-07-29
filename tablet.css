@@ -1,0 +1,8 @@
+/* ==========================================================================
+   tablet.css — 601px–1024px fine-tuning
+   ========================================================================== */
+@media (min-width: 601px) and (max-width: 1024px){
+  .app-main{ padding:var(--sp-6) var(--sp-5) var(--sp-12); }
+  .grid-4{ grid-template-columns:repeat(2,1fr); }
+  .grid-3{ grid-template-columns:repeat(2,1fr); }
+}

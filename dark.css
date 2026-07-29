@@ -1,0 +1,21 @@
+/* ==========================================================================
+   dark.css — Adjustments that aren't pure token swaps
+   Most theming happens via CSS variables in variables.css ([data-theme="dark"]).
+   This file only holds overrides that need dark-specific values/behaviour.
+   ========================================================================== */
+
+[data-theme="dark"] .card,
+[data-theme="dark"] .stat-card{
+  box-shadow:0 8px 24px rgba(0,0,0,.35);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar{ width:10px; height:10px; }
+[data-theme="dark"] ::-webkit-scrollbar-track{ background:var(--bg-alt); }
+[data-theme="dark"] ::-webkit-scrollbar-thumb{ background:#3A4A40; border-radius:var(--r-full); }
+
+[data-theme="dark"] .brand .mark{ box-shadow:0 4px 14px rgba(201,160,106,.25); }
+
+[data-theme="dark"] .ring-track{ stroke:rgba(255,255,255,.08); }
+
+/* Slightly reduce glass opacity contrast on dark surfaces layered over images */
+[data-theme="dark"] .stub-card .icon{ opacity:.9; }

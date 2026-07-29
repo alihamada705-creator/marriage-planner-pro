@@ -1,0 +1,12 @@
+/* ==========================================================================
+   mobile.css — < 600px fine-tuning (mobile-first base already in style.css)
+   ========================================================================== */
+@media (max-width: 600px){
+  .page-head h1{ font-size:var(--fs-xl); }
+  .card{ padding:var(--sp-4); border-radius:var(--r-md); }
+  .ring-wrap{ width:120px; height:120px; }
+  .stat-card{ padding:var(--sp-3) var(--sp-4); }
+  .stat-card .val{ font-size:var(--fs-md); }
+  .btn{ padding:9px 16px; }
+  .table th,.table td{ padding:8px 4px; font-size:var(--fs-xs); }
+}

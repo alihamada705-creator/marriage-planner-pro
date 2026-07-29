@@ -1,0 +1,7 @@
+/* ==========================================================================
+   desktop.css — 1025px+ fine-tuning
+   ========================================================================== */
+@media (min-width: 1025px){
+  .app-main{ padding:var(--sp-10) var(--sp-8) var(--sp-16); }
+  .card.hoverable:hover{ transform:translateY(-3px); }
+}
